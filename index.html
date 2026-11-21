@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -135,3 +136,142 @@
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planify | Pricing Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Planify<span>.</span></div>
+        <a href="#pricing" class="nav-btn">Get Started</a>
+    </header>
+
+    <main class="container" id="pricing">
+
+        <section class="hero">
+            <p class="tagline">SIMPLE & TRANSPARENT PRICING</p>
+            <h1>Choose the perfect plan<br>for your <span>next big idea.</span></h1>
+            <p class="subtitle">
+                Powerful tools, flexible plans and everything you need
+                to grow your business.
+            </p>
+
+            <div class="billing">
+                <span id="monthlyLabel" class="active">Monthly</span>
+
+                <label class="switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="slider"></span>
+                </label>
+
+                <span id="yearlyLabel">Yearly</span>
+                <span class="save-badge">Save 25%</span>
+            </div>
+        </section>
+
+        <section class="pricing-grid">
+
+            <!-- STARTER PLAN -->
+            <div class="pricing-card">
+                <div class="plan-icon">✦</div>
+                <h2>Starter</h2>
+                <p class="plan-desc">Perfect for getting started.</p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="9" data-yearly="81">9</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <button class="plan-btn">Get Started</button>
+
+                <div class="features">
+                    <p>✓ 5 Projects</p>
+                    <p>✓ Basic Analytics</p>
+                    <p>✓ 5 GB Storage</p>
+                    <p>✓ Email Support</p>
+                </div>
+            </div>
+
+            <!-- PROFESSIONAL PLAN -->
+            <div class="pricing-card popular">
+
+                <div class="ribbon">MOST POPULAR</div>
+
+                <div class="plan-icon">✧</div>
+                <h2>Professional</h2>
+                <p class="plan-desc">For growing teams and creators.</p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="19" data-yearly="171">19</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <button class="plan-btn featured-btn">Choose Plan</button>
+
+                <div class="features">
+                    <p>✓ Unlimited Projects</p>
+                    <p>✓ Advanced Analytics</p>
+                    <p>✓ 50 GB Storage</p>
+                    <p>✓ Priority Support</p>
+                    <p>✓ Team Collaboration</p>
+                </div>
+            </div>
+
+            <!-- ENTERPRISE PLAN -->
+            <div class="pricing-card">
+
+                <div class="ribbon best-value">BEST VALUE</div>
+
+                <div class="plan-icon">✺</div>
+                <h2>Enterprise</h2>
+                <p class="plan-desc">Power and flexibility at scale.</p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="39" data-yearly="351">39</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <button class="plan-btn">Contact Sales</button>
+
+                <div class="features">
+                    <p>✓ Everything in Pro</p>
+                    <p>✓ Unlimited Storage</p>
+                    <p>✓ Custom Integrations</p>
+                    <p>✓ Dedicated Support</p>
+                    <p>✓ Advanced Security</p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Planify. Designed for ambitious ideas.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+>>>>>>> 6a09bf28b942f7d8f1044ac467f088fd5e7e7409
